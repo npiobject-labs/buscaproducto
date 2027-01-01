@@ -3,46 +3,46 @@
   "url": "https://geizhals.eu/?fs=mini+pc+16gb",
   "estado": 403,
   "tipo": "text/html; charset=UTF-8",
-  "bytes": 34102,
+  "bytes": 33936,
   "anti_bot": true,
   "final": "https://geizhals.eu/?fs=mini+pc+16gb",
-  "fecha": "2026-12-02 01:30 UTC"
+  "fecha": "2027-01-01 14:39 UTC"
  },
  "idealo": {
   "url": "https://www.idealo.es/resultados.html?q=mini+pc+16gb",
   "estado": 403,
   "tipo": "text/html",
-  "bytes": 3886,
+  "bytes": 1190,
   "anti_bot": false,
   "final": "https://www.idealo.es/resultados.html?q=mini+pc+16gb",
-  "fecha": "2026-12-02 01:30 UTC"
+  "fecha": "2027-01-01 14:39 UTC"
  },
  "pccomponentes": {
   "url": "https://www.pccomponentes.com/buscar/?query=mini+pc+16gb",
   "estado": 403,
   "tipo": "text/html; charset=UTF-8",
-  "bytes": 5707,
+  "bytes": 5532,
   "anti_bot": true,
   "final": "https://www.pccomponentes.com/buscar/?query=mini+pc+16gb",
-  "fecha": "2026-12-02 01:30 UTC"
+  "fecha": "2027-01-01 14:39 UTC"
  },
  "chollometro": {
   "url": "https://www.chollometro.com/search?q=mini+pc+16gb",
   "estado": 200,
   "tipo": "text/html; charset=utf-8",
-  "bytes": 138033,
+  "bytes": 131258,
   "anti_bot": false,
   "final": "https://www.chollometro.com/search?q=mini+pc+16gb",
-  "fecha": "2026-12-02 01:30 UTC"
+  "fecha": "2027-01-01 14:39 UTC"
  },
  "chollometro-rss": {
   "url": "https://www.chollometro.com/rss/busqueda?q=mini+pc+16gb",
   "estado": 404,
   "tipo": "text/html; charset=UTF-8",
-  "bytes": 26247,
+  "bytes": 22100,
   "anti_bot": false,
   "final": "https://www.chollometro.com/rss/busqueda?q=mini+pc+16gb",
-  "fecha": "2026-12-02 01:30 UTC"
+  "fecha": "2027-01-01 14:39 UTC"
  },
  "kelkoo": {
   "url": "https://www.kelkoo.es/ss-mini+pc+16gb.html",
@@ -51,43 +51,43 @@
   "bytes": 772,
   "anti_bot": true,
   "final": "https://www.kelkoo.es/ss-mini+pc+16gb.html",
-  "fecha": "2026-12-02 01:30 UTC"
+  "fecha": "2027-01-01 14:39 UTC"
  },
  "coolmod": {
   "url": "https://www.coolmod.com/busqueda/?q=mini+pc+16gb",
   "estado": 403,
   "tipo": "text/html",
-  "bytes": 14283,
+  "bytes": 14282,
   "anti_bot": true,
   "final": "https://www.coolmod.com/busqueda/?q=mini+pc+16gb",
-  "fecha": "2026-12-02 01:30 UTC"
+  "fecha": "2027-01-01 14:39 UTC"
  },
  "mediamarkt": {
   "url": "https://www.mediamarkt.es/es/search.html?query=mini+pc+16gb",
   "estado": 403,
   "tipo": "text/html; charset=UTF-8",
-  "bytes": 13377,
+  "bytes": 13196,
   "anti_bot": true,
   "final": "https://www.mediamarkt.es/es/search.html?query=mini+pc+16gb",
-  "fecha": "2026-12-02 01:30 UTC"
+  "fecha": "2027-01-01 14:39 UTC"
  },
  "backmarket": {
   "url": "https://www.backmarket.es/es-es/search?q=mini+pc+16gb",
   "estado": 403,
   "tipo": "text/html; charset=UTF-8",
-  "bytes": 6013,
+  "bytes": 5789,
   "anti_bot": true,
   "final": "https://www.backmarket.es/es-es/search?q=mini+pc+16gb",
-  "fecha": "2026-12-02 01:30 UTC"
+  "fecha": "2027-01-01 14:39 UTC"
  },
  "geeknetic": {
   "url": "https://www.geeknetic.es/comparador-precios/buscar/mini+pc+16gb",
   "estado": 200,
   "tipo": "text/html; Charset=UTF-8",
-  "bytes": 87388,
+  "bytes": 84836,
   "anti_bot": false,
   "final": "https://www.geeknetic.es/",
-  "fecha": "2026-12-02 01:30 UTC"
+  "fecha": "2027-01-01 14:39 UTC"
  },
  "notebookcheck": {
   "url": "https://www.notebookcheck.org/Suche.99.0.html?q=mini+pc+16gb",
@@ -96,6 +96,6 @@
   "bytes": 2962,
   "anti_bot": true,
   "final": "https://www.notebookcheck.org/Suche.99.0.html?q=mini+pc+16gb",
-  "fecha": "2026-12-02 01:30 UTC"
+  "fecha": "2027-01-01 14:39 UTC"
  }
 }

@@ -1,13 +1,13 @@
 # robots.txt de las fuentes
 
-Generado por `fuentes.yml` el 2026-12-02 01:30 UTC. User-Agent: `buscaproducto/1.0 (+https://github.com/npiobject-labs/buscaproducto)`.
+Generado por `fuentes.yml` el 2027-01-01 14:39 UTC. User-Agent: `buscaproducto/1.0 (+https://github.com/npiobject-labs/buscaproducto)`.
 
 | Dominio | Herramientas | Estado | Reglas relevantes (User-agent: * / buscaproducto) |
 |---|---|---|---|
 | https://apify.com | apify | 200 | Allow: /; Disallow: /*?_rsc; Disallow: /*&_rsc |
 | https://changedetection.io | changedetection | 200 | Allow: /core/*.css$; Allow: /core/*.css?; Allow: /core/*.js$; Allow: /core/*.js?; Allow: /core/*.gif; Allow: /core/*.jpg; Allow: /core/*.jpeg; Allow: /core/*.png; Allow: /core/*.svg; Allow: /profiles/*.css$; Allow: /profiles/*.css?; Allow: /profiles/*.js$ … |
 | https://chatgpt.com | chatgpt | 200 | Allow: /unauth-mweb/assets/; Allow: /$; Allow: /?*; Allow: /api/share/og/; Allow: /g/; Allow: /s/; Allow: /gg/v/; Allow: /m/; Allow: /share/; Allow: /maps$; Allow: /maps/; Allow: /*/maps$ … |
-| https://claude.ai | claude | 200 | Allow: /api/desktop/; Disallow: /api/*; Disallow: /lti/* |
+| https://claude.ai | claude | 200 | Allow: /api/desktop/; Disallow: /api/*; Disallow: /lti/*; Disallow: /export-archive/ |
 | https://copilot.microsoft.com | copilot | 200 | Allow: /; Disallow: /chats/* |
 | https://core.telegram.org | telegram | 404 | (sin robots.txt) |
 | https://developer.ebay.com | ebay-browse | 404 | (sin robots.txt) |
@@ -15,8 +15,8 @@ Generado por `fuentes.yml` el 2026-12-02 01:30 UTC. User-Agent: `buscaproducto/1
 | https://es.aliexpress.com | aliexpress | 200 | Disallow: /items/*; Disallow: /bin/*; Disallow: /search/*; Allow: /wholesale.html$; Allow: /wholesale-page-*.html; Disallow: /productdetail/*; Allow: /api/data_homepage.do; Disallow: /api/*; Disallow: /api*.do; Disallow: /apps/*; Disallow: /downloads/*; Disallow: /wishlist/* … |
 | https://es.camelcamelcamel.com | camelcamelcamel | 200 | Allow: /; Allow: /ads.txt; Disallow: /search; Disallow: /camels/new; Disallow: /product/*/detail; Disallow: /track; Disallow: /set_language; Disallow: /camels*; Disallow: /edit*; Disallow: /danazon/*; Disallow: /auth/*; Disallow: /camelfarm/ev … |
 | https://es.wallapop.com | wallapop | 403 | (vacío) |
-| https://firecrawl.dev | firecrawl | 200 | Allow: /; Disallow: /_next/static/; Disallow: /_next/static/css/; Disallow: /logos; Disallow: /api/; Allow: /api/exchange/provider-og/; Allow: /api/exchange/alexandria-og/; Disallow: /assets; Disallow: /assets-original; Disallow: /fonts |
-| https://fly.io | fly | 200 | Allow: /; Disallow: /dashboard |
+| https://firecrawl.dev | firecrawl | 200 | Allow: /; Disallow: /_next/static/; Disallow: /_next/static/css/; Disallow: /logos; Disallow: /api/; Allow: /api/exchange/provider-og/; Allow: /api/exchange/alexandria-og/; Allow: /api/exchange/creator-item-og/; Disallow: /assets; Disallow: /assets-original; Disallow: /fonts; Disallow: /samples |
+| https://fly.io | fly | 200 | Allow: /; Disallow: /dashboard; Disallow: /lp/ |
 | https://forocoches.com | forocoches | 200 | Disallow: /foro/*styleid=; Disallow: /foro/calendar.php; Disallow: /foro/editpost.php; Disallow: /foro/memberlist.php; Disallow: /foro/misc.php; Disallow: /foro/newreply.php; Disallow: /foro/newthread.php; Disallow: /foro/printthread.php; Disallow: /foro/private.php; Disallow: /foro/register.php; Disallow: /foro/report.php; Disallow: /foro/showgroups.php … |
 | https://geizhals.eu | geizhals | 200 | Disallow: /; Disallow: /?rfetch=; Disallow: /redir/; Disallow: /analytics/; Disallow: /?fs=; Disallow: /*?*asuch=; Disallow: /*?*mobile=; Disallow: /*?*sort=; Disallow: /*?*bpim=; Disallow: /*?*bpmax=; Disallow: /*?*v=; Disallow: /*?*plz= … |
 | https://gemini.google.com | gemini | 200 | Allow: /app/download; Disallow: /app/; Disallow: /chat/ |
@@ -25,7 +25,7 @@ Generado por `fuentes.yml` el 2026-12-02 01:30 UTC. User-Agent: `buscaproducto/1
 | https://liliputing.com | liliputing | 200 | Allow: /; Disallow: /wp-login.php; Disallow: /wp-admin/; Crawl-delay: 10 |
 | https://pages.github.com | github-pages | 200 | (vacío) |
 | https://playwright.dev | playwright | 200 | (vacío) |
-| https://scraperapi.com | scraperapi | 200 | Disallow: /wp-admin/; Disallow: /wp-login.php; Disallow: /terms/; Allow: /wp-content/uploads/ |
+| https://scraperapi.com | scraperapi | 200 | Disallow: /wp-admin/; Disallow: /wp-login.php; Allow: /wp-content/uploads/ |
 | https://scrapy.org | scrapy | 200 | Allow: / |
 | https://serpapi.com | serpapi | 200 | Disallow: /samples/; Disallow: /searches/; Disallow: /search?; Disallow: /search.json; Disallow: /search.html |
 | https://serper.dev | serper | 200 | (vacío) |
@@ -38,12 +38,12 @@ Generado por `fuentes.yml` el 2026-12-02 01:30 UTC. User-Agent: `buscaproducto/1
 | https://www.geeknetic.es | geeknetic | 200 | Disallow: /campaign; Disallow: /pubbann; Disallow: /advert; Disallow: /sharelink/; Disallow: /clic.asp; Disallow: /comprecios-click.asp; Disallow: /comparador-precios/*/ver-tienda; Allow: /ads.txt |
 | https://www.google.es | gemini, google-shopping | 200 | (vacío) |
 | https://www.idealo.es | idealo | 403 | (vacío) |
-| https://www.kelkoo.es | kelkoo | 200 | (vacío) |
-| https://www.mediamarkt.es | mediamarkt | 200 | (vacío) |
+| https://www.kelkoo.es | kelkoo | 200 | Allow: /*ts=true*; Allow: /c/*tipo=*; Allow: /c/*marca=*; Allow: /c/*ps=true*; Allow: /blog/*?page=*; Allow: /c/*appliance_placement=*; Allow: /c/*brand=*; Allow: /c/*hob_type=*; Allow: /c/*loading_type=*; Allow: /c/*processor_family=*; Allow: /c/*product_type=*; Allow: /c/*purpose=* … |
+| https://www.mediamarkt.es | mediamarkt | 200 | Disallow: /ca/; Disallow: /gl/; Disallow: /eu/; Disallow: /api/v1/partners/; Disallow: /api/v1/graphql?operationName=GetPaidBundles; Disallow: /api/v1/graphql?operationName=GetFreeBundles; Disallow: /api/v1/msg; Disallow: /api/v1/mms-sst; Disallow: /cdn-cgi/bm/cv/; Disallow: /rde_server/; Disallow: /webapp/wcs/stores/servlet/LogonForm; Disallow: /webapp/wcs/stores/servlet/MultiChannelMANewsletterRegister … |
 | https://www.mediavida.com | forocoches | 200 | Disallow: /temp/; Disallow: /foro/thumbs.php; Disallow: /cache/; Disallow: /util/twitter.php; Disallow: /util/bc.php; Disallow: /login; Disallow: /registro; Disallow: /foro/*/responder$ |
 | https://www.notebookcheck.org | notebookcheck | 200 | Disallow: /nbcbattery/; Disallow: /cdn-cgi/ |
 | https://www.pccomponentes.com | pccomponentes | 403 | (vacío) |
-| https://www.perplexity.ai | perplexity | 200 | Disallow: /*?*q=; Disallow: /search/new; Disallow: /search?*/; Disallow: /marketing/prerelease/; Disallow: /external-edit/; Disallow: /onboarding/; Disallow: /join/ |
+| https://www.perplexity.ai | perplexity | 200 | Disallow: /*?*q=; Disallow: /search/new; Disallow: /search?*/; Disallow: /marketing/prerelease/; Disallow: /external-edit/; Disallow: /onboarding/; Disallow: /cos/; Disallow: /join/ |
 | https://www.python-httpx.org | httpx-selectolax | 404 | (sin robots.txt) |
 | https://www.reddit.com | r-homeserver, r-minipcs, reddit-api | 200 | Disallow: / |
 | https://www.servethehome.com | servethehome | 404 | (sin robots.txt) |
